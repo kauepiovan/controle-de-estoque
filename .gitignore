@@ -86,3 +86,7 @@ cscope.*
 
 # Arquivos locais de contexto para IA
 AGENTS.md
+
+# Arquivos de dados gerados em execucao local
+produtos.txt
+produtos.bin
