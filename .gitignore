@@ -1,0 +1,88 @@
+# Objetos e arquivos de dependência compilados
+*.o
+*.lo
+*.slo
+*.obj
+*.ko
+*.d
+
+# Cabeçalhos pré-compilados
+*.gch
+*.pch
+
+# Bibliotecas estáticas e compartilhadas (Linux)
+*.a
+*.la
+*.lai
+*.so
+*.so.*
+
+# Executáveis e binários gerados
+*.out
+*.elf
+*.bin
+a.out
+
+# Diretórios de build
+build/
+builddir/
+bin/
+obj/
+out/
+dist/
+cmake-build-*/
+
+# CMake / Ninja
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+CMakeUserPresets.json
+Testing/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+_deps/
+.ninja_deps
+.ninja_log
+
+# Depuração, profiling, cobertura e core dumps
+*.su
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+gmon.out
+callgrind.out.*
+cachegrind.out.*
+massif.out.*
+core.[0-9]*
+vgcore.*
+
+# Ferramentas de análise / Language Servers (clangd, ccls, ctags, cscope)
+compile_commands.json
+.cache/
+.ccls-cache/
+tags
+TAGS
+GTAGS
+GRTAGS
+GPATH
+cscope.*
+
+# Editores, IDEs e arquivos temporários do Linux
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.#*
+\#*\#
+.directory
+.Trash-*
+*.bak
+*.tmp
+*.log
+
+# Arquivos locais de contexto para IA
+AGENTS.md
